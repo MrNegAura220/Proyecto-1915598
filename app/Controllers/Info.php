@@ -6,6 +6,7 @@ class Info extends BaseController
 {
     public function index(): string
     {
+        d(config('Proyecto'));
         $proyecto = config('Proyecto');
         $app      = config('App');
 
